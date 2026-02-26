@@ -1,0 +1,46 @@
+﻿@model IEnumerable<Shop_HieuBStore.Models.Product>
+
+@{
+    Layout = "~/Areas/Admin/Views/Shared/_Layout.cshtml";
+}
+
+<h2>Danh sách sản phẩm</h2>
+<table class="table">
+    <thead>
+        <tr>
+            <th>Mã sản phẩm</th>
+            <th>Tên sản phầm</th>
+            <th>Loại</th>
+            <th>Giá</th>
+            <th>Hình Ảnh</th>
+            <th>Nhà cung cấp</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Id</td>
+                <td>@item.Name</td>
+                <td>
+                    <a asp-area="Admin" asp-controller="Products" asp-action="Edit" asp-route-id="@item.Id">Sửa</a>
+                </td>
+                <td>@item.CategoryId</td>
+                <td>@item.Price.ToString("N0")</td>
+                <td>
+                    @if (!string.IsNullOrEmpty(item.ImageUrl))
+                    {
+                        <img src="@item.ImageUrl" alt="@item.Name" style="height:40px;" />
+                    }
+                </td>
+                <td>@item.Supplier</td>
+                <td>
+                    <a href="@Url.Action("Edit", "Products", new { area = "Admin", id = item.Id })">Sửa</a> |
+                    <a href="@Url.Action("Delete", "Products", new { area = "Admin", id = item.Id })">Xóa</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+<a href="@Url.Action("Create", "Products", new { area = "Admin" })">Thêm mới</a>

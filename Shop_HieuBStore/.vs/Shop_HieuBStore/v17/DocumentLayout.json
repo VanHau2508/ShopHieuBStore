@@ -1,0 +1,849 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\doanct\\Shop_HieuBStore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\areas\\admin\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\areas\\admin\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\areas\\admin\\models\\adminproductviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\areas\\admin\\models\\adminproductviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\areas\\admin\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\areas\\admin\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\models\\nhacungcap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\models\\nhacungcap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\controllers\\baivietcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\controllers\\baivietcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\controllers\\donhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\controllers\\donhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\controllers\\giohangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\controllers\\giohangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\controllers\\khachhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\controllers\\khachhangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\controllers\\trangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\controllers\\trangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\data\\shop_hieubstorecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\data\\shop_hieubstorecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\areas\\admin\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\areas\\admin\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\models\\chitiethoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\models\\chitiethoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\models\\giohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\models\\giohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\models\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\models\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\areas\\admin\\views\\products\\test.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\areas\\admin\\views\\products\\test.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\models\\baiviet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\models\\baiviet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\models\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\models\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\areas\\admin\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\areas\\admin\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\areas\\admin\\views\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\areas\\admin\\views\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\areas\\admin\\views\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\areas\\admin\\views\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\views\\giohang\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\views\\giohang\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\views\\khachhang\\dangky.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\views\\khachhang\\dangky.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\views\\baiviet\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\views\\baiviet\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\views\\baiviet\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\views\\baiviet\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\views\\donhang\\donhangdadat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\views\\donhang\\donhangdadat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\migrations\\20250801031839_addbaiviet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\migrations\\20250801031839_addbaiviet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\views\\trang\\lienhe.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\views\\trang\\lienhe.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\views\\trang\\gioithieu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\views\\trang\\gioithieu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\views\\trang\\chinhsach.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\views\\trang\\chinhsach.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\views\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\views\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\views\\khachhang\\xacnhandangxuat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\views\\khachhang\\xacnhandangxuat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\views\\khachhang\\dangnhap.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\views\\khachhang\\dangnhap.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\migrations\\20250709091603_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\migrations\\20250709091603_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\migrations\\20250723164339_addkhachhangtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\migrations\\20250723164339_addkhachhangtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\migrations\\20250723153523_removepasswordcolumn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\migrations\\20250723153523_removepasswordcolumn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\migrations\\20250723152359_addusertable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\migrations\\20250723152359_addusertable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\migrations\\20250725160213_adddongiatogiohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\migrations\\20250725160213_adddongiatogiohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|d:\\doanct\\shop_hieubstore\\shop_hieubstore\\migrations\\20250726163613_update_chitiethoadon_compositekey.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2424E63F-C376-460F-8978-C8E9215C15AA}|Shop_HieuBStore\\Shop_HieuBStore.csproj|solutionrelative:shop_hieubstore\\migrations\\20250726163613_update_chitiethoadon_compositekey.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminProductViewModel.cs",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Areas\\Admin\\Models\\AdminProductViewModel.cs",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Areas\\Admin\\Models\\AdminProductViewModel.cs",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Areas\\Admin\\Models\\AdminProductViewModel.cs",
+              "RelativeToolTip": "Shop_HieuBStore\\Areas\\Admin\\Models\\AdminProductViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAA/AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T07:30:37.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Shop_HieuBStore\\Areas\\Admin\\Controllers\\ProductsController.cs",
+              "ViewState": "AQIAAJEAAAAAAAAAAAAwwIIAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T07:26:45.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Shop_HieuBStore\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T09:00:58.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DonHangController.cs",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Controllers\\DonHangController.cs",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Controllers\\DonHangController.cs",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Controllers\\DonHangController.cs",
+              "RelativeToolTip": "Shop_HieuBStore\\Controllers\\DonHangController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T15:30:19.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Models\\Product.cs",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Models\\Product.cs",
+              "RelativeToolTip": "Shop_HieuBStore\\Models\\Product.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAAswCYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T07:33:23.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Program.cs",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Program.cs",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Program.cs",
+              "RelativeToolTip": "Shop_HieuBStore\\Program.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAADwvyUAAAAwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T10:01:57.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NhaCungCap.cs",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Models\\NhaCungCap.cs",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Models\\NhaCungCap.cs",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Models\\NhaCungCap.cs",
+              "RelativeToolTip": "Shop_HieuBStore\\Models\\NhaCungCap.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAADwvwoAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T08:22:48.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Models\\Category.cs",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Models\\Category.cs",
+              "RelativeToolTip": "Shop_HieuBStore\\Models\\Category.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T09:58:00.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Areas\\Admin\\Views\\Products\\Create.cshtml",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Areas\\Admin\\Views\\Products\\Create.cshtml",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Areas\\Admin\\Views\\Products\\Create.cshtml",
+              "RelativeToolTip": "Shop_HieuBStore\\Areas\\Admin\\Views\\Products\\Create.cshtml",
+              "ViewState": "AQIAAAIAAAAAAAAAAADwvzAAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-05T05:46:13.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Shop_HieuBStore\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAABMAAAAAAAAAAADwvygAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-04T10:03:35.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BaiVietController.cs",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Controllers\\BaiVietController.cs",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Controllers\\BaiVietController.cs",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Controllers\\BaiVietController.cs",
+              "RelativeToolTip": "Shop_HieuBStore\\Controllers\\BaiVietController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T02:26:01.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GioHangController.cs",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Controllers\\GioHangController.cs",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Controllers\\GioHangController.cs",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Controllers\\GioHangController.cs",
+              "RelativeToolTip": "Shop_HieuBStore\\Controllers\\GioHangController.cs",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAYwCYAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T16:06:05.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "KhachhangController.cs",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Controllers\\KhachhangController.cs",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Controllers\\KhachhangController.cs",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Controllers\\KhachhangController.cs",
+              "RelativeToolTip": "Shop_HieuBStore\\Controllers\\KhachhangController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T15:20:50.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Shop_HieuBStore\\Controllers\\ProductsController.cs",
+              "ViewState": "AQIAAFgAAAAAAAAAAAAkwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T07:23:51.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TrangController.cs",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Controllers\\TrangController.cs",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Controllers\\TrangController.cs",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Controllers\\TrangController.cs",
+              "RelativeToolTip": "Shop_HieuBStore\\Controllers\\TrangController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T15:01:59.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Shop_HieuBStoreContext.cs",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Data\\Shop_HieuBStoreContext.cs",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Data\\Shop_HieuBStoreContext.cs",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Data\\Shop_HieuBStoreContext.cs",
+              "RelativeToolTip": "Shop_HieuBStore\\Data\\Shop_HieuBStoreContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAA6AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T16:28:15.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Areas\\Admin\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Areas\\Admin\\Views\\Products\\Index.cshtml",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Areas\\Admin\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "Shop_HieuBStore\\Areas\\Admin\\Views\\Products\\Index.cshtml",
+              "ViewState": "AQIAACEAAAAAAAAAAAAAAAkAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-04T07:57:03.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "GioHang.cs",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Models\\GioHang.cs",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Models\\GioHang.cs",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Models\\GioHang.cs",
+              "RelativeToolTip": "Shop_HieuBStore\\Models\\GioHang.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T16:01:03.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Khachhang.cs",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Models\\Khachhang.cs",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Models\\Khachhang.cs",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Models\\Khachhang.cs",
+              "RelativeToolTip": "Shop_HieuBStore\\Models\\Khachhang.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T07:24:17.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ChitietHoadon.cs",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Models\\ChitietHoadon.cs",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Models\\ChitietHoadon.cs",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Models\\ChitietHoadon.cs",
+              "RelativeToolTip": "Shop_HieuBStore\\Models\\ChitietHoadon.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T14:59:59.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Test.cshtml",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Areas\\Admin\\Views\\Products\\Test.cshtml",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Areas\\Admin\\Views\\Products\\Test.cshtml",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Areas\\Admin\\Views\\Products\\Test.cshtml",
+              "RelativeToolTip": "Shop_HieuBStore\\Areas\\Admin\\Views\\Products\\Test.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-05T08:31:28.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\wwwroot\\css\\site.css",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "Shop_HieuBStore\\wwwroot\\css\\site.css",
+              "ViewState": "AQIAAKYAAAAAAAAAAAAAAK8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-07-10T05:11:26.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "HoaDon.cs",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Models\\HoaDon.cs",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Models\\HoaDon.cs",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Models\\HoaDon.cs",
+              "RelativeToolTip": "Shop_HieuBStore\\Models\\HoaDon.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T14:57:32.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "BaiViet.cs",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Models\\BaiViet.cs",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Models\\BaiViet.cs",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Models\\BaiViet.cs",
+              "RelativeToolTip": "Shop_HieuBStore\\Models\\BaiViet.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T03:15:54.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "style.css",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\css\\style.css",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\wwwroot\\css\\style.css",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\css\\style.css",
+              "RelativeToolTip": "Shop_HieuBStore\\wwwroot\\css\\style.css",
+              "ViewState": "AQIAAJYAAAAAAAAAAAAAAKoAAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-08T06:51:50.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Areas\\Admin\\Views\\Products\\Details.cshtml",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Areas\\Admin\\Views\\Products\\Details.cshtml",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Areas\\Admin\\Views\\Products\\Details.cshtml",
+              "RelativeToolTip": "Shop_HieuBStore\\Areas\\Admin\\Views\\Products\\Details.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-04T09:30:17.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Areas\\Admin\\Views\\Products\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Areas\\Admin\\Views\\Products\\Edit.cshtml",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Areas\\Admin\\Views\\Products\\Edit.cshtml",
+              "RelativeToolTip": "Shop_HieuBStore\\Areas\\Admin\\Views\\Products\\Edit.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-04T10:00:51.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\appsettings.json",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\appsettings.json",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\appsettings.json",
+              "RelativeToolTip": "Shop_HieuBStore\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-09T07:37:42.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Areas\\Admin\\Views\\Products\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Areas\\Admin\\Views\\Products\\Delete.cshtml",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Areas\\Admin\\Views\\Products\\Delete.cshtml",
+              "RelativeToolTip": "Shop_HieuBStore\\Areas\\Admin\\Views\\Products\\Delete.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-05T06:14:32.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Dangky.cshtml",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Views\\Khachhang\\Dangky.cshtml",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Views\\Khachhang\\Dangky.cshtml",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Views\\Khachhang\\Dangky.cshtml",
+              "RelativeToolTip": "Shop_HieuBStore\\Views\\Khachhang\\Dangky.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-23T15:55:09.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Views\\GioHang\\Index.cshtml",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Views\\GioHang\\Index.cshtml",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Views\\GioHang\\Index.cshtml",
+              "RelativeToolTip": "Shop_HieuBStore\\Views\\GioHang\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-24T16:15:30.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Views\\BaiViet\\Index.cshtml",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Views\\BaiViet\\Index.cshtml",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Views\\BaiViet\\Index.cshtml",
+              "RelativeToolTip": "Shop_HieuBStore\\Views\\BaiViet\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-01T02:24:26.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "DonHangDaDat.cshtml",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Views\\DonHang\\DonHangDaDat.cshtml",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Views\\DonHang\\DonHangDaDat.cshtml",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Views\\DonHang\\DonHangDaDat.cshtml",
+              "RelativeToolTip": "Shop_HieuBStore\\Views\\DonHang\\DonHangDaDat.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACIAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-30T14:47:30.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Views\\BaiViet\\Details.cshtml",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Views\\BaiViet\\Details.cshtml",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Views\\BaiViet\\Details.cshtml",
+              "RelativeToolTip": "Shop_HieuBStore\\Views\\BaiViet\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-01T03:08:38.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "20250801031839_AddBaiViet.cs",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Migrations\\20250801031839_AddBaiViet.cs",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Migrations\\20250801031839_AddBaiViet.cs",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Migrations\\20250801031839_AddBaiViet.cs",
+              "RelativeToolTip": "Shop_HieuBStore\\Migrations\\20250801031839_AddBaiViet.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T03:18:39.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Shop_HieuBStore\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAcwEYAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-09T09:24:34.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "LienHe.cshtml",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Views\\Trang\\LienHe.cshtml",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Views\\Trang\\LienHe.cshtml",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Views\\Trang\\LienHe.cshtml",
+              "RelativeToolTip": "Shop_HieuBStore\\Views\\Trang\\LienHe.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-24T15:04:02.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "GioiThieu.cshtml",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Views\\Trang\\GioiThieu.cshtml",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Views\\Trang\\GioiThieu.cshtml",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Views\\Trang\\GioiThieu.cshtml",
+              "RelativeToolTip": "Shop_HieuBStore\\Views\\Trang\\GioiThieu.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-24T15:03:35.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ChinhSach.cshtml",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Views\\Trang\\ChinhSach.cshtml",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Views\\Trang\\ChinhSach.cshtml",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Views\\Trang\\ChinhSach.cshtml",
+              "RelativeToolTip": "Shop_HieuBStore\\Views\\Trang\\ChinhSach.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAwwCYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-24T15:03:47.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Shop_HieuBStore\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAEQAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-09T09:03:09.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "20250726163613_Update_ChiTietHoaDon_CompositeKey.cs",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Migrations\\20250726163613_Update_ChiTietHoaDon_CompositeKey.cs",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Migrations\\20250726163613_Update_ChiTietHoaDon_CompositeKey.cs",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Migrations\\20250726163613_Update_ChiTietHoaDon_CompositeKey.cs",
+              "RelativeToolTip": "Shop_HieuBStore\\Migrations\\20250726163613_Update_ChiTietHoaDon_CompositeKey.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T16:36:13.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Views\\Products\\Details.cshtml",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Views\\Products\\Details.cshtml",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Views\\Products\\Details.cshtml",
+              "RelativeToolTip": "Shop_HieuBStore\\Views\\Products\\Details.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-23T14:52:27.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "20250725160213_AddDonGiaToGioHang.cs",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Migrations\\20250725160213_AddDonGiaToGioHang.cs",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Migrations\\20250725160213_AddDonGiaToGioHang.cs",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Migrations\\20250725160213_AddDonGiaToGioHang.cs",
+              "RelativeToolTip": "Shop_HieuBStore\\Migrations\\20250725160213_AddDonGiaToGioHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T16:02:14.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Views\\Products\\Index.cshtml",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "Shop_HieuBStore\\Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAAYAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-12T08:03:32.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "XacNhanDangXuat.cshtml",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Views\\Khachhang\\XacNhanDangXuat.cshtml",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Views\\Khachhang\\XacNhanDangXuat.cshtml",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Views\\Khachhang\\XacNhanDangXuat.cshtml",
+              "RelativeToolTip": "Shop_HieuBStore\\Views\\Khachhang\\XacNhanDangXuat.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-24T14:44:49.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Dangnhap.cshtml",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Views\\Khachhang\\Dangnhap.cshtml",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Views\\Khachhang\\Dangnhap.cshtml",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Views\\Khachhang\\Dangnhap.cshtml",
+              "RelativeToolTip": "Shop_HieuBStore\\Views\\Khachhang\\Dangnhap.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-23T15:57:09.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "20250723164339_AddKHACHHANGTable.cs",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Migrations\\20250723164339_AddKHACHHANGTable.cs",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Migrations\\20250723164339_AddKHACHHANGTable.cs",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Migrations\\20250723164339_AddKHACHHANGTable.cs",
+              "RelativeToolTip": "Shop_HieuBStore\\Migrations\\20250723164339_AddKHACHHANGTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T16:43:40.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "20250723153523_RemovePasswordColumn.cs",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Migrations\\20250723153523_RemovePasswordColumn.cs",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Migrations\\20250723153523_RemovePasswordColumn.cs",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Migrations\\20250723153523_RemovePasswordColumn.cs",
+              "RelativeToolTip": "Shop_HieuBStore\\Migrations\\20250723153523_RemovePasswordColumn.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T15:35:23.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "20250723152359_AddUserTable.cs",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Migrations\\20250723152359_AddUserTable.cs",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Migrations\\20250723152359_AddUserTable.cs",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Migrations\\20250723152359_AddUserTable.cs",
+              "RelativeToolTip": "Shop_HieuBStore\\Migrations\\20250723152359_AddUserTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T15:24:00.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "20250709091603_InitialCreate.cs",
+              "DocumentMoniker": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Migrations\\20250709091603_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Shop_HieuBStore\\Migrations\\20250709091603_InitialCreate.cs",
+              "ToolTip": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\Migrations\\20250709091603_InitialCreate.cs",
+              "RelativeToolTip": "Shop_HieuBStore\\Migrations\\20250709091603_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T09:16:03.291Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1135,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 982,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

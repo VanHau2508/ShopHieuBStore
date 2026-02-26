@@ -1,0 +1,409 @@
+﻿@model IEnumerable<Shop_HieuBStore.Models.Product>
+
+<!-- Hero Section -->
+<section id="heroCarousel" class="carousel slide" data-bs-ride="carousel" style="width: 100%; margin: 0; padding: 0;">
+    <div class="carousel-inner">
+
+        <!-- Slide 1 -->
+        <div class="carousel-item active">
+            <div style="background-image: url('/img/hero-1.jpg'); background-size: cover; background-position: center; width: 100vw; height: 80vh; position: relative;">
+                <div style="background-color: rgba(0,0,0,0.5); position: absolute; top:0; left:0; right:0; bottom:0;"></div>
+                <div class="d-flex flex-column justify-content-center align-items-center text-center position-relative" style="height: 100%; z-index: 1;">
+                    <h1 class="display-4 text-white fw-bold">HIẾU B STORE</h1>
+                    <h3 class="display-5 text-white fw-bold">Chuyên Các Dòng Samsung Cao Cấp</h3>
+                    <p class="lead text-white" style="max-width: 600px;">Điện thoại Samsung chính hãng - Giá tốt, bảo hành uy tín</p>
+                    <a href="Products" class="btn btn-outline-light mt-3 px-4 py-2" style="font-size: 18px;">Xem ngay</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item">
+            <div style="background-image: url('/img/hero-2.jpg'); background-size: cover; background-position: center; width: 100vw; height: 80vh; position: relative;">
+                <div style="background-color: rgba(0,0,0,0.5); position: absolute; top:0; left:0; right:0; bottom:0;"></div>
+                <div class="d-flex flex-column justify-content-center align-items-center text-center position-relative" style="height: 100%; z-index: 1;">
+                    <h1 class="display-4 text-white fw-bold">HIẾU B STORE</h1>
+                    <h3 class="display-5 text-white fw-bold">Chuyên Các Dòng Samsung Cao Cấp</h3>
+                    <p class="lead text-white" style="max-width: 600px;">Đổi mới trong 30 ngày - Cam kết chính hãng</p>
+                    <a href="Products" class="btn btn-outline-light mt-3 px-4 py-2" style="font-size: 18px;">Xem ngay</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="carousel-item">
+            <div style="background-image: url('/img/hero-4.jpg'); background-size: cover; background-position: center; width: 100vw; height: 80vh; position: relative;">
+                <div style="background-color: rgba(0,0,0,0.5); position: absolute; top:0; left:0; right:0; bottom:0;"></div>
+                <div class="d-flex flex-column justify-content-center align-items-center text-center position-relative" style="height: 100%; z-index: 1;">
+                    <h1 class="display-4 text-white fw-bold">HIẾU B STORE</h1>
+                    <h3 class="display-5 text-white fw-bold">Chuyên Các Dòng Samsung Cao Cấp</h3>
+                    <p class="lead text-white" style="max-width: 600px;">Trải nghiệm đỉnh cao cùng Samsung chính hãng</p>
+                    <a href="Products" class="btn btn-outline-light mt-3 px-4 py-2" style="font-size: 18px;">Xem ngay</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Điều khiển -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+</section>
+
+<!-- Section collection -->
+<section class="py-5">
+    <div class="container" style="max-width: 1200px;">
+        <div class="row g-4">
+
+            <!-- Box 1 -->
+            <div class="col-lg-7 offset-lg-4">
+                <div class="position-relative">
+                    <img src="~/img/S25.jpg" class="img-fluid" style="max-width: 90%; margin: 0 auto; display: block;" alt="S25">
+                    <div class="position-absolute start-0 bottom-0 ps-3 pb-3">
+                        <h3 class="fw-bold mb-1">Sam Sung Galaxy S25</h3>
+                        <p class="mb-1" style="font-size: 13px;">Hiệu năng mạnh mẽ, thiết kế đột phá</p>
+                        <a href="@Url.Action("Details", "Products", new { Id = 18 })" class="text-dark text-decoration-none border-bottom border-dark" style="font-size: 12px; letter-spacing: 1px;">XEM NGAY</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Box 2 -->
+            <div class="col-lg-7 mt-lg-3">
+                <div class="position-relative">
+                    <img src="~/img/S24PLUS.jpg" class="img-fluid" style="max-width: 90%; margin: 0 auto; display: block;" alt="S24 Plus">
+                    <div class="position-absolute start-0 bottom-0 ps-3 pb-3">
+                        <h3 class="fw-bold mb-1">Sam Sung Galaxy S24 Plus</h3>
+                        <p class="mb-1" style="font-size: 13px;">Camera siêu nét, pin bền bỉ</p>
+                        <a href="@Url.Action("Details", "Products", new { Id = 16 })" class="text-dark text-decoration-none border-bottom border-dark" style="font-size: 12px; letter-spacing: 1px;">XEM NGAY</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Box 3 -->
+            <div class="col-lg-7 offset-lg-4">
+                <div class="position-relative">
+                    <img src="~/img/S23PLUS.jpg" class="img-fluid" style="max-width: 50%; margin: 0 auto; display: block;" alt="S23 Plus">
+                    <div class="position-absolute start-0 bottom-0 ps-3 pb-3">
+                        <h3 class="fw-bold mb-1">Sam Sung Galaxy S23 Plus</h3>
+                        <p class="mb-1" style="font-size: 13px;">Mượt mà, thời thượng</p>
+                        <a href="@Url.Action("Details", "Products", new { Id = 15 })" class="text-dark text-decoration-none border-bottom border-dark" style="font-size: 12px; letter-spacing: 1px;">XEM NGAY</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Box 4 -->
+            <div class="col-lg-7 mt-lg-3">
+                <div class="position-relative">
+                    <img src="~/img/note20u.jpg" class="img-fluid" style="max-width: 50%; margin: 0 auto; display: block;" alt="Note 20 Ultra">
+                    <div class="position-absolute start-0 bottom-0 ps-3 pb-3">
+                        <h3 class="fw-bold mb-1">Sam Sung Galaxy Note 20 Ultra</h3>
+                        <p class="mb-1" style="font-size: 13px;">Bút S Pen đỉnh cao, đa năng</p>
+                        <a href="@Url.Action("Details", "Products", new { Id = 21 })" class="text-dark text-decoration-none border-bottom border-dark" style="font-size: 12px; letter-spacing: 1px;">XEM NGAY</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Box 5 -->
+            <div class="col-lg-7 offset-lg-4">
+                <div class="position-relative">
+                    <img src="~/img/S24u.jpg" class="img-fluid" style="max-width: 50%; margin: 0 auto; display: block;" alt="S24 Ultra">
+                    <div class="position-absolute start-0 bottom-0 ps-3 pb-3">
+                        <h3 class="fw-bold mb-1">Sam Sung Galaxy S24 Ultra</h3>
+                        <p class="mb-1" style="font-size: 13px;">Camera 200MP, zoom siêu xa</p>
+                        <a href="@Url.Action("Details", "Products", new { Id = 5 })" class="text-dark text-decoration-none border-bottom border-dark" style="font-size: 12px; letter-spacing: 1px;">XEM NGAY</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- Sản phẩm nổi bật -->
+    <section class="container py-5">
+        <h1 class="text-center mb-5">Danh Mục Sản Phẩm Nổi Bật</h1>
+        <ul class="nav nav-tabs justify-content-center mb-4" id="productTabs" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="new-tab" data-bs-toggle="tab" data-bs-target="#new" type="button" role="tab">Mới nhất</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="hot-tab" data-bs-toggle="tab" data-bs-target="#hot" type="button" role="tab">Hot</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="bestseller-tab" data-bs-toggle="tab" data-bs-target="#bestseller" type="button" role="tab">Bán chạy</button>
+            </li>
+        </ul>
+
+        <div class="tab-content" id="productTabContent">
+            <!-- Mới nhất -->
+            <div class="tab-pane fade show active" id="new" role="tabpanel" aria-labelledby="new-tab">
+                <div class="row g-4">
+                    <div class="col-md-3 col-sm-6">
+                        <div class="border p-3 text-center h-100 d-flex flex-column justify-content-between">
+                            <img src="~/img/S25u.jpg" class="img-fluid mb-3" alt="S25 Ultra">
+                            <h6 class="fw-bold">Samsung Galaxy S25 Ultra</h6>
+                            <p class="mb-1 text-muted" style="font-size: 14px;">Công nghệ camera đỉnh cao</p>
+                            <p class="fw-bold text-danger">36.990.000₫</p>
+                            <a href="Products" class="btn btn-outline-dark btn-sm">Xem chi tiết</a>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="border p-3 text-center h-100 d-flex flex-column justify-content-between">
+                            <img src="~/img/ZFold7.jpg" class="img-fluid mb-3" alt="Galaxy Z Fold7">
+                            <h6 class="fw-bold">Samsung Galaxy Z Flod7</h6>
+                            <p class="mb-1 text-muted" style="font-size: 14px;">Công nghệ cao - Thiết kế thời thượng</p>
+                            <p class="fw-bold text-danger">49.990.000₫</p>
+                            <a href="Products" class="btn btn-outline-dark btn-sm">Xem chi tiết</a>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="border p-3 text-center h-100 d-flex flex-column justify-content-between">
+                            <img src="~/img/S25.jpg" class="img-fluid mb-3" alt="S25">
+                            <h6 class="fw-bold">Samsung Galaxy S25</h6>
+                            <p class="mb-1 text-muted" style="font-size: 14px;">Hiệu năng mạnh mẽ, camera AI</p>
+                            <p class="fw-bold text-danger">24.990.000₫</p>
+                            <a href="Products" class="btn btn-outline-dark btn-sm">Xem chi tiết</a>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="border p-3 text-center h-100 d-flex flex-column justify-content-between">
+                            <img src="~/img/ZFold6.jpg" class="img-fluid mb-3" alt="Galaxy Z Fold6">
+                            <h6 class="fw-bold">Samsung Galaxy Z Fold6</h6>
+                            <p class="mb-1 text-muted" style="font-size: 14px;">Mở rộng màn hình – Gập linh hoạt</p>
+                            <p class="fw-bold text-danger">29.990.000₫</p>
+                            <a href="Products" class="btn btn-outline-dark btn-sm">Xem chi tiết</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Hot -->
+            <div class="tab-pane fade" id="hot" role="tabpanel">
+                <div class="row g-4">
+                    <div class="col-md-3 col-sm-6">
+                        <div class="border p-3 text-center h-100 d-flex flex-column justify-content-between">
+                            <img src="~/img/S25u.jpg" class="img-fluid mb-3" alt="S25 Ultra">
+                            <h6 class="fw-bold">Samsung Galaxy S25 Ultra</h6>
+                            <p class="mb-1 text-muted" style="font-size: 14px;">Công nghệ camera đỉnh cao</p>
+                            <p class="fw-bold text-danger">36.990.000₫</p>
+                            <a href="Products" class="btn btn-outline-dark btn-sm">Xem chi tiết</a>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                         <div class="border p-3 text-center h-100 d-flex flex-column justify-content-between">
+                            <img src="~/img/S24PLUS.jpg" class="img-fluid mb-3" alt="S24 Plus">
+                            <h6 class="fw-bold">Samsung Galaxy S24 Plus</h6>
+                            <p class="mb-1 text-muted" style="font-size: 14px;">Hiệu năng mạnh, màn hình lớn</p>
+                            <p class="fw-bold text-danger">28.490.000₫</p>
+                            <a href="Products" class="btn btn-outline-dark btn-sm">Xem chi tiết</a>
+                         </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="border p-3 text-center h-100 d-flex flex-column justify-content-between">
+                            <img src="~/img/S23PLUS.jpg" class="img-fluid mb-3" alt="S23 Plus">
+                            <h6 class="fw-bold">Samsung Galaxy S23 Plus</h6>
+                            <p class="mb-1 text-muted" style="font-size: 14px;">Thiết kế tinh tế, pin trâu</p>
+                            <p class="fw-bold text-danger">20.990.000₫</p>
+                            <a href="Products" class="btn btn-outline-dark btn-sm">Xem chi tiết</a>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="border p-3 text-center h-100 d-flex flex-column justify-content-between">
+                            <img src="~/img/note20u.jpg" class="img-fluid mb-3" alt="Note 20 Ultra">
+                            <h6 class="fw-bold">Samsung Galaxy Note 20 Ultra</h6>
+                            <p class="mb-1 text-muted" style="font-size: 14px;">Bút S Pen – Đa nhiệm cực đỉnh</p>
+                            <p class="fw-bold text-danger">19.990.000₫</p>
+                            <a href="Product" class="btn btn-outline-dark btn-sm">Xem chi tiết</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+             <!-- Bán chạy -->
+            <div class="tab-pane fade" id="bestseller" role="tabpanel">
+                <div class="row g-4">
+                    <div class="col-md-3 col-sm-6">
+                        <div class="border p-3 text-center h-100 d-flex flex-column justify-content-between">
+                            <img src="~/img/A55.jpg" class="img-fluid mb-3" alt="A55">
+                            <h6 class="fw-bold">Samsung Galaxy A55</h6>
+                            <p class="mb-1 text-muted" style="font-size: 14px;">Cân bằng hiệu năng và giá</p>
+                            <p class="fw-bold text-danger">10.990.000₫</p>
+                            <a href="Product" class="btn btn-outline-dark btn-sm">Xem chi tiết</a>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="border p-3 text-center h-100 d-flex flex-column justify-content-between">
+                            <img src="~/img/A35.jpg" class="img-fluid mb-3" alt="A35">
+                            <h6 class="fw-bold">Samsung Galaxy A35</h6>
+                            <p class="mb-1 text-muted" style="font-size: 14px;">Pin khỏe, giá mềm cho mọi nhu cầu</p>
+                            <p class="fw-bold text-danger">7.990.000₫</p>
+                            <a href="Products" class="btn btn-outline-dark btn-sm">Xem chi tiết</a>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="border p-3 text-center h-100 d-flex flex-column justify-content-between">
+                            <img src="~/img/note20u.jpg" class="img-fluid mb-3" alt="Note 20 Ultra">
+                            <h6 class="fw-bold">Samsung Galaxy Note 20 Ultra</h6>
+                            <p class="mb-1 text-muted" style="font-size: 14px;">Bút S Pen – Đa nhiệm cực đỉnh</p>
+                            <p class="fw-bold text-danger">19.990.000₫</p>
+                            <a href="Product" class="btn btn-outline-dark btn-sm">Xem chi tiết</a>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="border p-3 text-center h-100 d-flex flex-column justify-content-between">
+                            <img src="~/img/m55.jpg" class="img-fluid mb-3" alt="Samsung Galaxy M55 5G">
+                            <h6 class="fw-bold">Samsung Galaxy M55 5G</h6>
+                            <p class="mb-1 text-muted" style="font-size: 14px;">Màn AMOLED 120Hz – Snapdragon 7 Gen 1</p>
+                            <p class="fw-bold text-danger">8.990.000₫</p>
+                            <a href="Product" class="btn btn-outline-dark btn-sm">Xem chi tiết</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<section class="facebook spad">
+    <h1 class="text-center mb-5">Mạng Xã Hội</h1>
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8">
+                <div class="row">
+                    <div class="col-4 p-1">
+                        <div class="facebook__item set-bg" data-setbg="img/PAGE1.jpg"></div>
+                    </div>
+                    <div class="col-4 p-1">
+                        <div class="facebook__item set-bg" data-setbg="img/PAGE2.jpg"></div>
+                    </div>
+                    <div class="col-4 p-1">
+                        <div class="facebook__item set-bg" data-setbg="img/PAGE3.jpg"></div>
+                    </div>
+                    <div class="col-4 p-1">
+                        <div class="facebook__item set-bg" data-setbg="img/PAGE4.jpg"></div>
+                    </div>
+                    <div class="col-4 p-1">
+                        <div class="facebook__item set-bg" data-setbg="img/PAGE5.jpg"></div>
+                    </div>
+                    <div class="col-4 p-1">
+                        <div class="facebook__item set-bg" data-setbg="img/PAGE6.jpg"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 d-flex flex-row align-items-center p-3">
+                <img src="img/logo_facebook.png" alt="Facebook Logo" style="width: 60px; height: 60px; margin-right: 15px;">
+                <div class="d-flex flex-column text-start">
+                    <h3 class="mb-2">Hiếu B Store</h3>
+                    <p class="mb-2" style="font-size: 14px;">Luôn cập nhật sản phẩm mới mỗi ngày trên Facebook</p>
+                    <p style="font-weight: bold; font-size: 18px; color: #3b5998;">#HIẾU B STORE</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-4 d-flex flex-row align-items-center justify-content-end p-3">
+                <div class="d-flex flex-column text-end">
+                    <h3 class="mb-2">Hiếu B Store</h3>
+                    <p class="mb-2" style="font-size: 14px;">Theo dõi Zalo để không bỏ lỡ ưu đãi và sản phẩm hot</p>
+                    <p style="font-weight: bold; font-size: 18px; color: #0068ff;">#Võ Văn Hiền</p>
+                </div>
+                <img src="img/logo_zalo.png" alt="Zalo Logo" style="width: 60px; height: 60px; margin-left: 15px;">
+            </div>
+
+            <div class="col-lg-8">
+                <div class="row">
+                    <div class="col-4 p-1">
+                        <div class="zalo__item set-bg" data-setbg="@Url.Content("~/img/zalo1.jpg")"></div>
+                    </div>
+                    <div class="col-4 p-1">
+                        <div class="zalo__item set-bg" data-setbg="@Url.Content("~/img/zalo2.jpg")"></div>
+                    </div>
+                    <div class="col-4 p-1">
+                        <div class="zalo__item set-bg" data-setbg="@Url.Content("~/img/zalo3.jpg")"></div>
+                    </div>
+                    <div class="col-4 p-1">
+                         <div class="zalo__item set-bg" data-setbg="@Url.Content("~/img/zalo4.jpg")"></div>
+                    </div>
+                    <div class="col-4 p-1">
+                          <div class="zalo__item set-bg" data-setbg="@Url.Content("~/img/zalo5.jpg")"></div>
+                    </div>
+                    <div class="col-4 p-1">
+                          <div class="zalo__item set-bg" data-setbg="@Url.Content("~/img/zalo6.jpg")"></div>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+</section>
+
+
+
+<!-- Footer -->
+<footer class="footer bg-dark text-light pt-5 pb-3" style="margin-top: 50px;">
+    <div class="container">
+        <div class="row">
+            <!-- Logo và mô tả -->
+            <div class="col-lg-3 col-md-6 col-sm-6 mb-4">
+                <div class="footer__about">
+                    <div style="padding-left: 50px;">
+                        <a href="/" class="navbar-brand fw-bold" style="font-size: 28px; letter-spacing: 0.5px;">
+                            Hiếu B Store<span style="color: red;">.</span>
+                        </a>
+                    </div>
+                    <p>Hiếu B Store — Chuyên các dòng Sam Sung cao cấp chính hãng, uy tín, chất lượng. Bảo hành chuẩn chỉ, hỗ trợ trả góp qua thẻ tín dụng.</p>
+                </div>
+            </div>
+
+            <!-- Liên kết nhanh -->
+            <div class="col-lg-2 col-md-3 col-sm-6 mb-4">
+                <h6>Danh mục</h6>
+                <ul class="list-unstyled">
+                    <li><a href="/Shop" class="text-light text-decoration-none">Điện thoại</a></li>
+                    <li><a href="/Accessories" class="text-light text-decoration-none">Phụ kiện</a></li>
+                    <li><a href="/Promotion" class="text-light text-decoration-none">Khuyến mãi</a></li>
+                    <li><a href="/Support" class="text-light text-decoration-none">Hỗ trợ</a></li>
+                </ul>
+            </div>
+
+            <!-- Chính sách -->
+            <div class="col-lg-3 col-md-3 col-sm-6 mb-4">
+                <h6>Chính sách</h6>
+                <ul class="list-unstyled">
+                    <li><a href="/Policy" class="text-light text-decoration-none">Bảo hành</a></li>
+                    <li><a href="/Shipping" class="text-light text-decoration-none">Vận chuyển</a></li>
+                    <li><a href="/Return" class="text-light text-decoration-none">Đổi trả</a></li>
+                    <li><a href="/Payment" class="text-light text-decoration-none">Thanh toán</a></li>
+                </ul>
+            </div>
+
+            <!-- Đăng ký nhận tin -->
+            <div class="col-lg-4 col-md-6 col-sm-12">
+                <h6>Đăng ký nhận tin</h6>
+                <p>Nhận thông tin mới nhất về sản phẩm, khuyến mãi & ưu đãi.</p>
+                <form action="#" class="d-flex">
+                    <input type="email" class="form-control me-2" placeholder="Email của bạn">
+                    <button type="submit" class="btn btn-primary">Gửi</button>
+                </form>
+                <div class="footer__social mt-3">
+                    <a href="#" class="text-light me-2"><i class="fa fa-facebook"></i></a>
+                    <a href="#" class="text-light me-2"><i class="fa fa-instagram"></i></a>
+                    <a href="#" class="text-light me-2"><i class="fa fa-youtube"></i></a>
+                    <a href="#" class="text-light"><i class="fa fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="row mt-4">
+            <div class="col-12 text-center">
+                <p class="mb-0">&copy; 2025 - <strong>Hiếu B Store</strong> | Thiết kế & phát triển bởi Hiền Hậu</p>
+            </div>
+        </div>
+    </div>
+</footer>
+

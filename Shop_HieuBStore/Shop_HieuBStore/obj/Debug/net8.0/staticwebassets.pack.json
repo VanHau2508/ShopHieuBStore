@@ -1,0 +1,637 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\Shop_HieuBStore.bundle.scp.css",
+      "PackagePath": "staticwebassets\\Shop_HieuBStore.bundle.scp.css"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\css\\elegant-icons.css",
+      "PackagePath": "staticwebassets\\css\\elegant-icons.css"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\css\\font-awesome.min.css",
+      "PackagePath": "staticwebassets\\css\\font-awesome.min.css"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\css\\magnific-popup.css",
+      "PackagePath": "staticwebassets\\css\\magnific-popup.css"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\css\\nice-select.css",
+      "PackagePath": "staticwebassets\\css\\nice-select.css"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\css\\owl.carousel.min.css",
+      "PackagePath": "staticwebassets\\css\\owl.carousel.min.css"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\css\\slicknav.min.css",
+      "PackagePath": "staticwebassets\\css\\slicknav.min.css"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\css\\style.css",
+      "PackagePath": "staticwebassets\\css\\style.css"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\css\\style.css.map",
+      "PackagePath": "staticwebassets\\css\\style.css.map"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\A35.jpg",
+      "PackagePath": "staticwebassets\\img\\A35.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\A55.jpg",
+      "PackagePath": "staticwebassets\\img\\A55.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\BL2.jpg",
+      "PackagePath": "staticwebassets\\img\\BL2.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\BL5.jpg",
+      "PackagePath": "staticwebassets\\img\\BL5.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\BL8.jpg",
+      "PackagePath": "staticwebassets\\img\\BL8.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\Blog1.jpg",
+      "PackagePath": "staticwebassets\\img\\Blog1.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\Blog2.jpg",
+      "PackagePath": "staticwebassets\\img\\Blog2.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\Blog3.jpg",
+      "PackagePath": "staticwebassets\\img\\Blog3.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\Blog4.jpg",
+      "PackagePath": "staticwebassets\\img\\Blog4.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\Blog5.jpg",
+      "PackagePath": "staticwebassets\\img\\Blog5.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\Blog6.jpg",
+      "PackagePath": "staticwebassets\\img\\Blog6.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\Blog7.jpg",
+      "PackagePath": "staticwebassets\\img\\Blog7.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\Blog8.jpg",
+      "PackagePath": "staticwebassets\\img\\Blog8.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\Blog9.jpg",
+      "PackagePath": "staticwebassets\\img\\Blog9.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\PAGE1.jpg",
+      "PackagePath": "staticwebassets\\img\\PAGE1.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\PAGE2.jpg",
+      "PackagePath": "staticwebassets\\img\\PAGE2.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\PAGE3.jpg",
+      "PackagePath": "staticwebassets\\img\\PAGE3.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\PAGE4.jpg",
+      "PackagePath": "staticwebassets\\img\\PAGE4.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\PAGE5.jpg",
+      "PackagePath": "staticwebassets\\img\\PAGE5.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\PAGE6.jpg",
+      "PackagePath": "staticwebassets\\img\\PAGE6.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\S23PLUS.jpg",
+      "PackagePath": "staticwebassets\\img\\S23PLUS.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\S24PLUS.jpg",
+      "PackagePath": "staticwebassets\\img\\S24PLUS.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\S24u.jpg",
+      "PackagePath": "staticwebassets\\img\\S24u.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\S25.jpg",
+      "PackagePath": "staticwebassets\\img\\S25.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\S25u.jpg",
+      "PackagePath": "staticwebassets\\img\\S25u.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\ZFlip6.jpg",
+      "PackagePath": "staticwebassets\\img\\ZFlip6.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\ZFold6.jpg",
+      "PackagePath": "staticwebassets\\img\\ZFold6.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\ZFold7.jpg",
+      "PackagePath": "staticwebassets\\img\\ZFold7.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\a12.jpg",
+      "PackagePath": "staticwebassets\\img\\a12.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\a15.jpg",
+      "PackagePath": "staticwebassets\\img\\a15.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\a17k.jpg",
+      "PackagePath": "staticwebassets\\img\\a17k.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\bb.jpg",
+      "PackagePath": "staticwebassets\\img\\bb.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\f21pro.jpg",
+      "PackagePath": "staticwebassets\\img\\f21pro.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\findn2flip.jpg",
+      "PackagePath": "staticwebassets\\img\\findn2flip.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\findx5pro.jpg",
+      "PackagePath": "staticwebassets\\img\\findx5pro.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\hero-1.jpg",
+      "PackagePath": "staticwebassets\\img\\hero-1.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\hero-2.jpg",
+      "PackagePath": "staticwebassets\\img\\hero-2.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\hero-4.jpg",
+      "PackagePath": "staticwebassets\\img\\hero-4.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\hero-bg.jpg",
+      "PackagePath": "staticwebassets\\img\\hero-bg.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\home.jpg",
+      "PackagePath": "staticwebassets\\img\\home.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\logo_facebook.png",
+      "PackagePath": "staticwebassets\\img\\logo_facebook.png"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\logo_zalo.png",
+      "PackagePath": "staticwebassets\\img\\logo_zalo.png"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\m33.jpg",
+      "PackagePath": "staticwebassets\\img\\m33.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\m44.jpg",
+      "PackagePath": "staticwebassets\\img\\m44.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\m55.jpg",
+      "PackagePath": "staticwebassets\\img\\m55.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\note13.jpg",
+      "PackagePath": "staticwebassets\\img\\note13.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\note13pro.jpg",
+      "PackagePath": "staticwebassets\\img\\note13pro.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\note20u.jpg",
+      "PackagePath": "staticwebassets\\img\\note20u.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\oppo11f.jpg",
+      "PackagePath": "staticwebassets\\img\\oppo11f.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\oppoA58.jpg",
+      "PackagePath": "staticwebassets\\img\\oppoA58.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\oppoA78.jpg",
+      "PackagePath": "staticwebassets\\img\\oppoA78.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\oppo_reno10.jpg",
+      "PackagePath": "staticwebassets\\img\\oppo_reno10.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\pocof5.jpg",
+      "PackagePath": "staticwebassets\\img\\pocof5.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\pocox6pro.jpg",
+      "PackagePath": "staticwebassets\\img\\pocox6pro.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\redmi13c.jpg",
+      "PackagePath": "staticwebassets\\img\\redmi13c.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\s22u.jpeg",
+      "PackagePath": "staticwebassets\\img\\s22u.jpeg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\s23plus.jpeg",
+      "PackagePath": "staticwebassets\\img\\s23plus.jpeg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\t1x.jpg",
+      "PackagePath": "staticwebassets\\img\\t1x.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\v235g.jpg",
+      "PackagePath": "staticwebassets\\img\\v235g.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\v27e.jpg",
+      "PackagePath": "staticwebassets\\img\\v27e.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\v30.jpg",
+      "PackagePath": "staticwebassets\\img\\v30.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\x90pro.jpg",
+      "PackagePath": "staticwebassets\\img\\x90pro.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\xiaomi13pro.jpg",
+      "PackagePath": "staticwebassets\\img\\xiaomi13pro.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\xiaomi13t.jpg",
+      "PackagePath": "staticwebassets\\img\\xiaomi13t.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\xiaomi14.jpg",
+      "PackagePath": "staticwebassets\\img\\xiaomi14.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\y16.jpg",
+      "PackagePath": "staticwebassets\\img\\y16.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\y22s.jpg",
+      "PackagePath": "staticwebassets\\img\\y22s.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\y36.jpg",
+      "PackagePath": "staticwebassets\\img\\y36.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\zalo1.jpg",
+      "PackagePath": "staticwebassets\\img\\zalo1.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\zalo2.jpg",
+      "PackagePath": "staticwebassets\\img\\zalo2.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\zalo3.jpg",
+      "PackagePath": "staticwebassets\\img\\zalo3.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\zalo4.jpg",
+      "PackagePath": "staticwebassets\\img\\zalo4.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\zalo5.jpg",
+      "PackagePath": "staticwebassets\\img\\zalo5.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\img\\zalo6.jpg",
+      "PackagePath": "staticwebassets\\img\\zalo6.jpg"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\js\\jquery-3.3.1.min.js",
+      "PackagePath": "staticwebassets\\js\\jquery-3.3.1.min.js"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\js\\jquery.countdown.min.js",
+      "PackagePath": "staticwebassets\\js\\jquery.countdown.min.js"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\js\\jquery.magnific-popup.min.js",
+      "PackagePath": "staticwebassets\\js\\jquery.magnific-popup.min.js"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\js\\jquery.nice-select.min.js",
+      "PackagePath": "staticwebassets\\js\\jquery.nice-select.min.js"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\js\\jquery.nicescroll.min.js",
+      "PackagePath": "staticwebassets\\js\\jquery.nicescroll.min.js"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\js\\jquery.slicknav.js",
+      "PackagePath": "staticwebassets\\js\\jquery.slicknav.js"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\js\\main.js",
+      "PackagePath": "staticwebassets\\js\\main.js"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\js\\mixitup.min.js",
+      "PackagePath": "staticwebassets\\js\\mixitup.min.js"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\js\\owl.carousel.min.js",
+      "PackagePath": "staticwebassets\\js\\owl.carousel.min.js"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "D:\\doanct\\Shop_HieuBStore\\Shop_HieuBStore\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Shop_HieuBStore.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.Shop_HieuBStore.props",
+      "PackagePath": "build\\Shop_HieuBStore.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.Shop_HieuBStore.props",
+      "PackagePath": "buildMultiTargeting\\Shop_HieuBStore.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.Shop_HieuBStore.props",
+      "PackagePath": "buildTransitive\\Shop_HieuBStore.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

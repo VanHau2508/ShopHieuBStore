@@ -1,0 +1,175 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+    position: relative;
+    min-height: 100%;
+    height: 100%;
+}
+
+
+body {
+    margin-bottom: 60px;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.nav-link {
+    font-size: 18px;
+    font-weight: 600;
+    color: black !important;
+    text-transform: uppercase;
+    margin-right: 20px;
+    transition: all 0.3s;
+}
+
+    .nav-link:hover {
+        color: red !important;
+    }
+
+    .nav-link.active {
+        color: red !important;
+        border-bottom: 2px solid red;
+    }
+
+.navbar-brand {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.position-relative:hover img {
+    opacity: 0.8;
+    transition: 0.3s;
+}
+
+.position-relative:hover a {
+    color: red !important;
+    border-color: red !important;
+}
+
+.position-relative:hover img {
+    opacity: 0.9;
+    transition: all 0.5s;
+}
+
+.tab-pane {
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+    .tab-pane.active.show {
+        opacity: 1;
+    }
+
+.header__top {
+    font-size: 14px;
+}
+
+    .header__top a {
+        text-decoration: none;
+    }
+
+
+.footer {
+    background: #111;
+    color: #fff;
+    padding: 40px 0;
+    margin-top: auto;
+}
+
+.set-bg {
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+
+.instagram__item {
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+}
+
+.social-text h2 {
+    font-size: 30px;
+}
+
+.social-text p {
+    font-size: 16px;
+    color: #333;
+}
+
+.facebook__item {
+    background-size: cover;
+    background-position: center;
+    height: 200px;
+    border-radius: 8px;
+}
+
+.zalo__item {
+    background-size: cover;
+    background-position: center;
+    height: 200px;
+    border-radius: 8px;
+}
+
+
+.login-container {
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    padding: 40px;
+    transition: all 0.3s ease-in-out;
+}
+
+    .login-container:hover {
+        box-shadow: 0 0 25px rgba(0, 0, 0, 0.15);
+    }
+
+    .login-container h2 {
+        font-weight: bold;
+        color: #343a40;
+        letter-spacing: 1px;
+    }
+
+    .login-container label {
+        font-weight: 500;
+        color: #495057;
+    }
+
+    .login-container .form-control {
+        border-radius: 8px;
+        border: 1px solid #ced4da;
+        transition: border-color 0.3s;
+    }
+
+        .login-container .form-control:focus {
+            border-color: #0d6efd;
+            box-shadow: none;
+        }
+
+    .login-container .btn-dark {
+        border-radius: 8px;
+        padding: 10px;
+        font-weight: 600;
+    }
+
+    .login-container a {
+        text-decoration: none;
+        color: #0d6efd;
+    }
+
+        .login-container a:hover {
+            text-decoration: underline;
+        }

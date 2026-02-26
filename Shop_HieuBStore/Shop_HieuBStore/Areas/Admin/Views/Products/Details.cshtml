@@ -1,0 +1,25 @@
+﻿@model Shop_HieuBStore.Models.Product
+@{
+    ViewData["Title"] = "Chi tiết sản phẩm";
+    Layout = "~/Areas/Admin/Views/Shared/_Layout.cshtml";
+}
+<h2>Chi tiết sản phẩm</h2>
+<table class="table">
+    <tr><td>Mã:</td><td>@Model.Id</td></tr>
+    <tr><td>Tên:</td><td>@Model.Name</td></tr>
+    <tr><td>Loại:</td><td>@Model.CategoryId</td></tr>
+    <tr><td>Nhà cung cấp:</td><td>@Model.SupplierId</td></tr>
+    <tr><td>Giá:</td><td>@Model.Price.ToString("N0")</td></tr>
+    <tr><td>Mô tả:</td><td>@Model.Description</td></tr>
+    <tr>
+        <td>Ảnh:</td>
+        <td>
+            @if (!string.IsNullOrEmpty(Model.ImageUrl))
+            {
+                <img src="@Model.ImageUrl" style="height:80px" />
+            }
+        </td>
+    </tr>
+</table>
+<a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-primary">Sửa</a>
+<a asp-action="Index" class="btn btn-secondary">Quay lại</a>

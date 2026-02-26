@@ -1,0 +1,20 @@
+﻿@model Shop_HieuBStore.Models.Product
+@{
+    ViewData["Title"] = "Xóa sản phẩm";
+    Layout = "~/Areas/Admin/Views/Shared/_Layout.cshtml";
+}
+<h2>Bạn có chắc muốn xóa sản phẩm này?</h2>
+<div>
+    <h4>@Model.Name</h4>
+    <img src="@Model.ImageUrl" style="height:80px" />
+    <dl class="row">
+        <dt class="col-sm-2">Giá</dt>
+        <dd class="col-sm-10">@Model.Price.ToString("N0")</dd>
+        <!-- Thêm các thông tin khác nếu muốn -->
+    </dl>
+    <form asp-action="Delete">
+        <input type="hidden" asp-for="Id" />
+        <button type="submit" class="btn btn-danger">Xóa</button>
+        <a asp-action="Index" class="btn btn-secondary">Huỷ</a>
+    </form>
+</div>

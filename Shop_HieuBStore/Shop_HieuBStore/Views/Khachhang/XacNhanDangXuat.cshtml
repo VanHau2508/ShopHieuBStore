@@ -1,0 +1,14 @@
+﻿@{
+    ViewData["Title"] = "Xác nhận đăng xuất";
+}
+
+<div class="container text-center py-5" style="max-width: 600px;">
+    <h2 class="mb-4">Bạn có chắc chắn muốn đăng xuất không?</h2>
+
+    <form asp-action="DangXuat" method="post">
+        @Html.AntiForgeryToken()
+        <button type="submit" class="btn btn-danger me-3">Đăng xuất</button>
+        <a asp-controller="Home" asp-action="Index" class="btn btn-secondary">Hủy</a>
+    </form>
+</div>
+

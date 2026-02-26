@@ -1,0 +1,19 @@
+﻿@{
+    ViewData["Title"] = "Thanh toán thành công";
+}
+
+<div class="container mt-5 text-center">
+    <h2 class="text-success">🎉 Thanh toán thành công!</h2>
+    <p>Cảm ơn bạn đã mua hàng tại Hiếu B Store.</p>
+
+    <div class="mt-4">
+        <a asp-controller="DonHang" asp-action="DonHangDaDat" class="btn btn-primary">
+            Xem đơn hàng đã đặt
+        </a>
+
+        <a asp-controller="Products" asp-action="Index" class="btn btn-outline-secondary ml-2">
+            Tiếp tục mua sắm
+        </a>
+    </div>
+</div>
+

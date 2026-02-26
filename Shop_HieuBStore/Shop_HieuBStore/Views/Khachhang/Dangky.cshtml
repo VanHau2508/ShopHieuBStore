@@ -1,0 +1,44 @@
+﻿@model Shop_HieuBStore.Models.KHACHHANG
+@{
+    ViewData["Title"] = "Đăng ký";
+}
+
+<div class="container py-5" style="max-width: 500px;">
+    <h2 class="text-center mb-4" style="font-family: 'Montserrat', sans-serif;">Đăng ký tài khoản</h2>
+    <form asp-action="Dangky" method="post">
+        <div class="mb-3">
+            <label for="HoTen" class="form-label">Họ tên</label>
+            <input type="text" name="HoTen" class="form-control" required />
+        </div>
+        <div class="mb-3">
+            <label for="Tendangnhap" class="form-label">Tên đăng nhập</label>
+            <input type="text" name="Tendangnhap" class="form-control" required />
+        </div>
+        <div class="mb-3">
+            <label for="Matkhau" class="form-label">Mật khẩu</label>
+            <input type="password" name="Matkhau" class="form-control" required />
+        </div>
+        <div class="mb-3">
+            <label for="Email" class="form-label">Email</label>
+            <input type="email" name="Email" class="form-control" required />
+        </div>
+        <div class="mb-3">
+            <label for="DiaChi" class="form-label">Địa chỉ</label>
+            <input type="text" name="DiaChi" class="form-control" required />
+        </div>
+        <div class="mb-3">
+            <label for="DienThoai" class="form-label">SĐT</label>
+            <input type="text" name="DienThoai" class="form-control" required />
+        </div>
+        <div class="mb-3">
+            <label for="Namsinh" class="form-label">Năm sinh</label>
+            <input type="number" name="Namsinh" class="form-control" required />
+        </div>
+        <button type="submit" class="btn btn-dark w-100">Đăng ký</button>
+        <div class="text-center mt-3">
+            <a asp-action="Dangnhap">Đã có tài khoản? Đăng nhập</a>
+        </div>
+    </form>
+</div>
+
+
